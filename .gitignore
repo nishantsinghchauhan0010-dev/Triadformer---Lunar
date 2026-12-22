@@ -1,0 +1,7 @@
+data/strip_patches.npz
+data/*.tif
+data/*.qub
+out/
+__pycache__/
+*.pyc
+.DS_Store

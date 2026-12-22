@@ -1,0 +1,13 @@
+{
+ "id": "KAGGLE_USERNAME/triadformer-revision-runs",
+ "title": "triadformer-revision-runs",
+ "code_file": "run_training.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": false,
+ "dataset_sources": ["KAGGLE_USERNAME/triadformer-revision-data"],
+ "competition_sources": [],
+ "kernel_sources": []
+}
